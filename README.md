@@ -1,6 +1,6 @@
-# A Sky Full of Stars — 画廊补全补丁 v1.3
+# 《仰望夜空的星辰》画廊补全补丁 v1.3
 
-Steam 版《A Sky Full of Stars 仰望夜空的星辰》画廊扩展补丁：补回画廊缺失的 **33 个多图 CG 条目** 和 **17 个 SCENE 场景回放**。
+Steam 版《仰望夜空的星辰》（A Sky Full of Stars）画廊扩展补丁：补回画廊缺失的 **33 个多图 CG 条目** 和 **17 个 SCENE 场景回放**。
 
 > 本补丁包含成人向 H 场景内容，仅适合 18 岁以上玩家。
 
@@ -14,12 +14,12 @@ Steam 版《A Sky Full of Stars 仰望夜空的星辰》画廊扩展补丁：补
 
 ## 使用条件（重要）
 
-**本补丁是《A Sky Full of Stars 内容还原补丁》v1.0.6 的叠加扩展，不是独立的内容补全补丁。**
+**本补丁是《仰望夜空的星辰》内容还原补丁 v1.0.6 的叠加扩展，不是独立的内容补全补丁。**
 
 必须同时满足：
 
-1. 拥有 Steam 版《A Sky Full of Stars》（App ID 745960）。
-2. **先安装** [《A Sky Full of Stars 内容还原补丁》](https://github.com/Madao-1639/A_Sky_Full_of_Stars_Content_Restoration_Patch) **v1.0.6**，并确认它安装成功。
+1. 拥有 Steam 版《仰望夜空的星辰》（App ID 745960）。
+2. **先安装** [《仰望夜空的星辰》内容还原补丁](https://github.com/Madao-1639/A_Sky_Full_of_Stars_Content_Restoration_Patch) **v1.0.6**，并确认它安装成功。
 3. 安装本补丁前先关闭游戏。
 
 **纯原版 Steam 不能直接装本补丁。** 实测：纯原版 + 只装 v1.3 时，「插画」第 8 页可显示，但点第一个缩略图会弹 `ErrorLog`（LUA(0)），无法进入 CG；因为 33 组 CG 素材、还原剧情脚本、语音与文本都在内容还原补丁里。
@@ -34,7 +34,7 @@ Steam「验证游戏文件完整性」会把内容还原补丁和本补丁都还
 
 ## 安装步骤
 
-1. 确认已安装《A Sky Full of Stars 内容还原补丁》v1.0.6。
+1. 确认已安装《仰望夜空的星辰》内容还原补丁 v1.0.6。
 2. 关闭游戏。
 3. 双击 `install.bat`；它会自动检测游戏目录，按提示确认路径后自动备份并覆盖 5 个文件。也可以把游戏文件夹（内有 `AdvHD.exe`）拖到 `install.bat` 上运行。
 4. 从 Steam 启动游戏，进入「画集」：
