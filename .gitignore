@@ -1,0 +1,4 @@
+# local backups / temp
+_GalleryCG_Patch_Backup/
+*.tmp
+__pycache__/
